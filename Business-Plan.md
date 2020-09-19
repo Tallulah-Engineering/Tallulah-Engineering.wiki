@@ -11,7 +11,7 @@ Things
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-## **External opportunities that exist**
+## **External Opportunities That Exist**
 
 Stuff
 
