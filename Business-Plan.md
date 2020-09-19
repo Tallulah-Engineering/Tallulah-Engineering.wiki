@@ -3,20 +3,21 @@
 _Slogan_ 
 
 ***
-
-
-**Long-Term Vision Statement**
+ 
+ 
+## **Long-Term Vision Statement**
 
 Things
-
-**External opportunities that exist**
+***
+## **External opportunities that exist**
 
 Stuff
-
-**Teams**
+***
+## **Teams**
 
 People
+***
 
-**Strategy**
+## **Strategy**
 
 Do stuff
