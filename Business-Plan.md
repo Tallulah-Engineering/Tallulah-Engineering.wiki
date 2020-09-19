@@ -1,6 +1,6 @@
 # **Company Name**
 
-> _Slogan_ 
+_Slogan_ 
 
 ***
 
