@@ -3,7 +3,8 @@
 
 _A Slogan Goes Here_ 
 
-<p>&nbsp;</p>
+***
+
 <p>&nbsp;</p>
  
 ## **Long-Term Vision Statement**
