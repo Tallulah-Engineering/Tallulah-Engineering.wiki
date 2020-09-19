@@ -2,10 +2,11 @@
 
 _Slogan_ 
 
-Long-Term Vision Statement 
 
-External opportunities that exist 
+**Long-Term Vision Statement **
 
-Teams
+**External opportunities that exist **
 
-Strategy
+**Teams**
+
+**Strategy**
