@@ -1,26 +1,26 @@
 ***
  
-## **Long-Term Vision Statement**
+## Long-Term Vision Statement
 
 Things
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-## **External Opportunities That Exist**
+## External Opportunities That Exist
 
 Stuff
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-## **Teams**
+## Teams
 
 People
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-## **Strategy**
+## Strategy
 
 Do stuff
 
