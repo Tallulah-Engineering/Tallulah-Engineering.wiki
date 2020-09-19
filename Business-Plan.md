@@ -1,11 +1,4 @@
 ***
-# Tallulah Engineering
-
- _A Slogan Goes Here_ 
-
-***
-
-<p>&nbsp;</p>
  
 ## **Long-Term Vision Statement**
 
