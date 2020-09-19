@@ -5,9 +5,9 @@ _Slogan_
 ***
 
 
-**Long-Term Vision Statement **
+**Long-Term Vision Statement**
 
-**External opportunities that exist **
+**External opportunities that exist**
 
 **Teams**
 
