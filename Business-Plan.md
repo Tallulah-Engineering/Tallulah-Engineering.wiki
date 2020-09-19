@@ -2,22 +2,34 @@
 
 _A Slogan Goes Here_ 
 
-***
- 
+<p>&nbsp;</p>
+<p>&nbsp;</p>
  
 ## **Long-Term Vision Statement**
 
 Things
-***
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
 ## **External opportunities that exist**
 
 Stuff
-***
+
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
 ## **Teams**
 
 People
-***
+
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 
 ## **Strategy**
 
 Do stuff
+
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
