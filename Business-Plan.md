@@ -1,4 +1,4 @@
-# **Tallulah Engineering**
+# Tallulah Engineering
 
 _A Slogan Goes Here_ 
 
@@ -33,3 +33,5 @@ Do stuff
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
+
+***
