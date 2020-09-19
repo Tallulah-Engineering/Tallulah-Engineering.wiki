@@ -1,12 +1,12 @@
 ***
  
-## **Core Items**
+## Core Items
 
 Things
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-## **Board**
+## Board
 
 People
 
