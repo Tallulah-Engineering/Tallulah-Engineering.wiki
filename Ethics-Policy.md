@@ -67,7 +67,5 @@ group and 42 percent of their employees are women.
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
 
 ***
