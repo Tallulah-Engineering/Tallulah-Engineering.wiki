@@ -5,9 +5,9 @@
 **Business Plan**
 
 * [Long-Term Vision Statement ](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Business-Plan#long-term-vision-statement)
-* [External Opportunities That Exist](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Business-Plan#external-opportunities-that-exist)
+* [External Opportunities](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Business-Plan#external-opportunities-that-exist)
 * [Our Team](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Business-Plan#our-team)
-* [Strategy for the Next 3 to 5 Years](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Business-Plan#strategy-for-the-next-3-to-5-years)
+* [Strategy](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Business-Plan#strategy-for-the-next-3-to-5-years)
 
 **Cultural Policy**
 
