@@ -13,9 +13,20 @@ Stuff
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-## Teams
+## Our Team
 
-People
+### Adam Boyd
+
+
+### EJ Varsovia
+
+
+### Jordan Cusick
+
+
+### Sterling Jeppson
+
+
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
