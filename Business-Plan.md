@@ -1,22 +1,22 @@
 ***
  
-## Long-Term Vision Statement
+# Long-Term Vision Statement
 
 Things
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-## External Opportunities That Exist
+# External Opportunities That Exist
 
 Stuff
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-## Our Team
+# Our Team
 
 
-### Adam Boyd 
+## Adam Boyd 
 <img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/Adam_Boyd_Profile_Pic.jpg" width = 100> 
 
 <p><i>&nbsp;&nbsp;&nbsp;&nbsp; Adam is student at California State University East Bay with an Associates Degree in Computer Science. He is currently our lead in the Business Plan section of our company, as well as the GitHub/YouTube presentation departments. Adam has previous technical knowledge and experience in microcontrollers, manufacturing, robotics and automation, and lends this knowledge to helping us create a quality product.</i></p>
@@ -46,7 +46,7 @@ Stuff
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-## Strategy
+# Strategy
 
 Do stuff
 
