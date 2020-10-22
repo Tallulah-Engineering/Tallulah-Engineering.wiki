@@ -2,6 +2,6 @@
 
 # **Welcome to the Tallulah Engineering!**
 
-_A Slogan Goes Here_
+_Innovative Solutions for the Future_
 
 ***
