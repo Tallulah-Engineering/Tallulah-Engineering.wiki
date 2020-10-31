@@ -44,7 +44,8 @@ Stuff
 ## Sterling Jeppson
 <img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/Sterling_Jeppson_Profile_Pic.jpg" width = 100>
 <p>&nbsp;</p>
-<p><i>&nbsp;&nbsp;&nbsp;&nbsp; Bio Here</p></i></p>
+<p><i>&nbsp;&nbsp;&nbsp;&nbsp; Sterling Jeppson is a computer science student at California State East Bay. He is currently our lead in the
+Ethics Policy section of our company. </p></i></p>
 
 
 <p>&nbsp;</p>
