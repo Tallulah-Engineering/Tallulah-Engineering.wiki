@@ -26,9 +26,9 @@ Stuff
 
 
 ## EJ Varsovia
-<img src = "https://easternfunding.com/wp-content/uploads/2018/11/sad-face-2.jpg" width = 100>
+<img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/IMG_0242.JPEG?raw=true" width = 100>
 <p>&nbsp;</p>
-<p><i>&nbsp;&nbsp;&nbsp;&nbsp; Emmanuel is a student at CSU East Bay with an Associate's in Math and Science and is currently studying for a Bachelor's degree in computer science. With experience as an Information Systems Specialist in United States Army Reserves, Emmanuel has led multiple teams at once with personnel being at a higher position than he is. On the civilian side, Emmanuel has experience working for Staple's EasyTech department, troubleshooting and repairing computers. With his experience he helps keep his team motivated and working hard, while also bringing technical experience. </i></p>
+<p><i>&nbsp;&nbsp;&nbsp;&nbsp; EJ is a student at CSU East Bay with an Associate's in Math and Science and is currently studying for a Bachelor's degree in computer science. With experience as an Information Systems Specialist in United States Army Reserves, EJ has led multiple teams at once with personnel being at a higher position than he is. On the civilian side, EJ has experience working for Staple's EasyTech department, troubleshooting and repairing computers. With his experience he helps keep his team motivated and working hard, while also bringing technical experience. </i></p>
 
 <p>&nbsp;</p>
 
