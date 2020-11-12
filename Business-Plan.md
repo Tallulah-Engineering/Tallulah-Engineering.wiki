@@ -1,12 +1,12 @@
 ***
  
-# Long-Term Vision Statement
+## Long-Term Vision Statement
 
 Things
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-# External Opportunities That Exist
+## External Opportunities That Exist
 
 Stuff
 
@@ -15,7 +15,7 @@ Stuff
 
 
 
-# Strategy for the Next 3 to 5 Years
+## Strategy for the Next 3 to 5 Years
 
 Do stuff
 
