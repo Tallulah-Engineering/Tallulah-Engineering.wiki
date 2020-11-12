@@ -8,15 +8,15 @@ _Innovative Solutions for the Future_
 
 <p>&nbsp;</p>
 
-# About Us
+## About Us
 
 Some words and stuff about our company, possibly a logo, maybe a 3d product render???
 
 <p>&nbsp;</p>
 
-# Our Team
+## Our Team
 
-## Adam Boyd 
+### Adam Boyd 
 <img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/Adam_Boyd_Profile_Pic.jpg" width = 100> 
 <p>&nbsp;</p>
 
@@ -25,7 +25,7 @@ Some words and stuff about our company, possibly a logo, maybe a 3d product rend
 <p>&nbsp;</p>
 
 
-## EJ Varsovia
+### EJ Varsovia
 <img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/IMG_0242.JPEG?raw=true" width = 100>
 <p>&nbsp;</p>
 <p><i>&nbsp;&nbsp;&nbsp;&nbsp; EJ is a student at CSU East Bay with an Associate's in Math and Science and is currently studying for a Bachelor's degree in computer science. With experience as an Information Systems Specialist in the United States Army Reserves, EJ has led multiple teams at once with personnel being at a higher position than he is. On the civilian side, EJ has experience working for Staple's EasyTech department, troubleshooting and repairing computers. With his experience he helps keep his team motivated and working hard, while also bringing technical experience. </i></p>
@@ -33,7 +33,7 @@ Some words and stuff about our company, possibly a logo, maybe a 3d product rend
 <p>&nbsp;</p>
 
 
-## Jordan Cusick
+### Jordan Cusick
 <img src = "https://easternfunding.com/wp-content/uploads/2018/11/sad-face-2.jpg" width = 100>
 <p>&nbsp;</p>
 <p><i>&nbsp;&nbsp;&nbsp;&nbsp; Jordan Cusick is a computer science student at CSU East Bay working towards a Bachelors Degree. Currently the lead of the Experimentation and Priorities section of our company, Jordan capitalizes on his strong analytical skills and creative insight to ensure our company's development goals are aligned with the needs of our customer base to maximize growth.
@@ -41,7 +41,7 @@ Some words and stuff about our company, possibly a logo, maybe a 3d product rend
 <p>&nbsp;</p>
 
 
-## Sterling Jeppson
+### Sterling Jeppson
 <img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/Sterling_Jeppson_Profile_Pic.jpg" width = 100>
 <p>&nbsp;</p>
 <p><i>&nbsp;&nbsp;&nbsp;&nbsp; Sterling Jeppson is a computer science student at California State East Bay. He is currently our lead in the
