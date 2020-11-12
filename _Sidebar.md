@@ -11,7 +11,6 @@
 
 * [Long-Term Vision Statement ](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Business-Plan#long-term-vision-statement)
 * [External Opportunities](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Business-Plan#external-opportunities-that-exist)
-* [Our Team](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Business-Plan#our-team)
 * [Strategy](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Business-Plan#strategy-for-the-next-3-to-5-years)
 
 **Cultural Policy**
