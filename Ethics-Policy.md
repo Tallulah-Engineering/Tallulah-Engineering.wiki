@@ -2,7 +2,7 @@
  
 # Core Items
 
-## Obey the Law
+### Obey the Law
 
 Our company and all of our employees are to remain in compliance with all business laws in all
 places in which we do business. Employees in their specific departments and roles will be held
@@ -11,7 +11,7 @@ holds responsibility to the public for any violations of law made by any of our 
 affiliation with our business.
 
 
-## Commitment to Customers Through High Quality Products and Services
+### Commitment to Customers Through High Quality Products and Services
 
 Our company seeks to gain and keep new customers through the quality of our products
 produced and through competitive pricing of our products. Our commitment to our customers
@@ -19,7 +19,7 @@ means that we will honor all commitments made for services, warranties, and retu
 commit to providing accurate and truthful information in the advertising and marketing of our
 products.
 
-## Commitment to Employees
+### Commitment to Employees
 
 Our company seeks to create an open and welcoming environment where all employees are
 comfortable to express their opinions on the direction of the company and are given
@@ -28,7 +28,7 @@ harassment, or bullying. We commit to fair and competitive pay at or above the r
 competitors. We also commit to equal pay for equal work. Employees will not be terminated
 without just cause and the reasons for termination will be clearly communicated.
 
-## Hire on the basis of merit with an emphasis on non discrimination
+### Hire on the basis of merit with an emphasis on non discrimination
 
 At our company employees are selected on the basis of merit, qualifications, and experience
 and on no other factors. We seek to remove bias from all stages of the hiring process including,
@@ -39,7 +39,7 @@ gender, religion, sexual orientation, or age.
 
 # Board
 
-## Dan Price
+### Dan Price
 
 In 2004 Dan Price founded a company called Gravity Payments. This company was created in
 response to a problem that Dan noticed with credit card companies charging too high of a rate
@@ -49,7 +49,7 @@ He committed in 2015 to a minimum salary of $70,000. In Response to pay increase
 productivity of his company increased. We want him on our board as his leadership embodies
 ethical code of conduct number 3 commitment to employees.
 
-## Jeff Bezos
+### Jeff Bezos
 
 In 1994 Jeff Bezos founded Amazon which started out as an online retailer of books. It later
 expanded to a general e-commerce website that sold a wide variety of items. Today it is the
@@ -58,7 +58,7 @@ part due to Jeff Bezos commitment to the Customers. Forbes has Amazon ranked fou
 among all companies in customer service. In particular customers enjoy the selection, pricing
 and delivery speeds that amazon achieves.
 
-## Carin Taylor
+### Carin Taylor
 
 Carin Taylor is the Chief Diversity Officer for Workday, a payroll software company based in
 Livermore California. Under her leadership Workday has achieved a 7th place rating by Forbes
