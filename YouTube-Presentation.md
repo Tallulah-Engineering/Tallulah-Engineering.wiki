@@ -1,3 +1,3 @@
 ##  Video Presentation of Our Company
 
-**[YouTube Video Presentation](https://youtu.be/dQw4w9WgXcQ)**
+**[Click Here](https://youtu.be/dQw4w9WgXcQ) to be redirected to our YouTube Video Presentation**
