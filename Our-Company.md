@@ -1,3 +1,4 @@
+# About Us
 
 Some words and stuff about our company, possibly a logo, maybe a 3d product render???
 
