@@ -2,27 +2,29 @@
  
 # Long-Term Vision Statement
 
-1) What are the goals?
+### What are the goals?
 
-2) Where did your idea come from ( a class, a job, a need)?
+### Where did your idea come from?
 
-3) What is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
+### What is the purpose, values and mission?
+
+_List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?_
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
 # External Opportunities That Exist
 
-## Co-Marketing
+### Co-Marketing
 Works great with...
 
-## Co-Development
+### Co-Development
 Branded versions...
 
-## Funding
+### Funding
 Investors...
 
-## Special Conferences
+### Special Conferences
 Trade Meetings...
 
 <p>&nbsp;</p>
@@ -36,13 +38,13 @@ Strategy for the next 3 to 5 years.
 
 <p>&nbsp;</p>
 
-## Key milestones/checkpoints 
+### Key milestones/checkpoints 
 Things
 
-## Metrics/Measurables
+### Metrics/Measurables
 Stuff
 
-## Differentiation
+### Differentiation
 Different Stuff
 
 <p>&nbsp;</p>
