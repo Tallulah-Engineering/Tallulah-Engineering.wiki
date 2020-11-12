@@ -2,6 +2,11 @@
 
 * [Home](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki#welcome-to-the-tallulah-engineering)
 
+**About Us**
+
+* [About Us](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Our-Company#about-us)
+* [Our Team](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/About-Us#our-team)
+
 **Business Plan**
 
 * [Long-Term Vision Statement ](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Business-Plan#long-term-vision-statement)
