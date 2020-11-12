@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki#welcome-to-the-tallulah-engineering)
 
-**About Us**
+**Our Company**
 
 * [About Us](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/Our-Company#about-us)
 * [Our Team](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki/About-Us#our-team)
