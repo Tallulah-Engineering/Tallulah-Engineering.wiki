@@ -1,3 +1,10 @@
+
+Some words and stuff about our company, possibly a logo, maybe a 3d product render???
+
+<p>&nbsp;</p>
+
+# Our Team
+
 ## Adam Boyd 
 <img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/Adam_Boyd_Profile_Pic.jpg" width = 100> 
 <p>&nbsp;</p>
