@@ -2,6 +2,8 @@
 
 # **Welcome to Tallulah Engineering!**
 
+![Tellulah Engineering Logo](https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/TE-Logo.png)
+
 _Innovative Solutions for the Future_
 
 ***
@@ -11,6 +13,8 @@ _Innovative Solutions for the Future_
 ## About Us
 
 Some words and stuff about our company, possibly a logo, maybe a 3d product render???
+
+<img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/TE%20Controller.JPG" width=800>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
