@@ -1,10 +1,9 @@
 ***
+<img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/TE-Logo.png">
 
-# **Welcome to Tallulah Engineering!**
+# **Welcome to Tallulah Engineering**
 
-![Tellulah Engineering Logo](https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/TE-Logo.png)
-
-_Innovative Solutions for the Future_
+###### ***Innovative Solutions for the Future***
 
 ***
 
@@ -12,7 +11,9 @@ _Innovative Solutions for the Future_
 
 ## About Us
 
-Some words and stuff about our company, possibly a logo, maybe a 3d product render???
+Some words and stuff about our company...
+
+<p>&nbsp;</p>
 
 <img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/TE%20Controller.JPG" width=800>
 
