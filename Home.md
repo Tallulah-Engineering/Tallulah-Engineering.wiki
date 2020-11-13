@@ -1,9 +1,6 @@
+***
 
-<img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/TE-Logo.png">
-
-# **Welcome to Tallulah Engineering**
-
-###### ***Innovative Solutions for the Future***
+<img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/TE-Banner.png">
 
 ***
 
