@@ -1,4 +1,4 @@
-***
+
 <img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/TE-Logo.png">
 
 # **Welcome to Tallulah Engineering**
