@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 
-## About Us
+# About Us
 
 Some words and stuff about our company...
 
@@ -17,7 +17,7 @@ Some words and stuff about our company...
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-## Our Team
+# Our Team
 
 ### Adam Boyd 
 <img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/Adam_Boyd_Profile_Pic.jpg" width = 100> 
