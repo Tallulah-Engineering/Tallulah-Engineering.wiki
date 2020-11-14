@@ -21,17 +21,9 @@ The flexible nature of our product, as well as the employment of industry standa
 
 Our company strives for innovation and cooperation, and as such is open to branded versions of our hardware from any of the companies listed above, as well as others that meet or exceed our companies standards of quality and ethics.
 
-<p>&nbsp;</p>
 
-### Funding
-Investors...
-
-### Special Conferences
-Trade Meetings...
-
-<p>&nbsp;</p>
-
-_Give REAL ideas not fake ones. Mention real companies and provide links to their homepage. For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments), Special conferences & how they fit with YOUR product/service and give URL_
+### Special Conferences and Shows
+We look forward to bringing our company and our products to the world. We will be planning on a presence at various industry conferences including [Flow Expo](http://fe2020.flowexpousa.com/), [The National Hardware Show](https://www.nationalhardwareshow.com/), and many others once the current health crisis allows.
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
