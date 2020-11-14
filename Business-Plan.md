@@ -31,6 +31,10 @@ Investors...
 Trade Meetings...
 
 <p>&nbsp;</p>
+
+_Give REAL ideas not fake ones. Mention real companies and provide links to their homepage. For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments), Special conferences & how they fit with YOUR product/service and give URL_
+
+<p>&nbsp;</p>
 <p>&nbsp;</p>
 
 
@@ -42,13 +46,16 @@ Strategy for the next 3 to 5 years.
 <p>&nbsp;</p>
 
 ### Key milestones/checkpoints 
-Things
+
+_Key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer._
 
 ### Metrics/Measurables
-Stuff
+
+_How to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs_
 
 ### Differentiation
-Different Stuff
+
+_How to differentiate from other companies in the field?_
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
