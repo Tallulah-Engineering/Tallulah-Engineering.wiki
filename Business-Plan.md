@@ -13,7 +13,12 @@ Technology has made strides in every sector of the world, and every year new tec
 
 ### What is our purpose, values and mission?
 
-###### _List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?_
+* How can we make it simple to set-up and use for the daily consumers?
+
+* How can we engineer our systems to produce an enjoyable user experience while also reducing their environmental impact?
+
+* How can we produce a top quality product while reducing consumer costs?
+
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
