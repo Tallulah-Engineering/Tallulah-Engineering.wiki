@@ -17,7 +17,7 @@ Technology has made strides in every sector of the world, and every year new tec
 
 * How can we engineer our systems to produce an enjoyable user experience while also reducing their environmental impact?
 
-* How can we produce a top quality product while reducing consumer costs?
+* How can we produce a top quality product while keeping the product affordable?
 
 
 <p>&nbsp;</p>
