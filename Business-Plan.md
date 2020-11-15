@@ -8,11 +8,12 @@ Our goal is to develop products that are both user friendly and improve the user
 
 ### Where did our idea come from?
 
-Our Brains...
+Technology has made strides in every sector of the world, and every year new technologies emerge that make life easier and increase the understanding of what is possible. Many of these ideas often come while doing mundane and everyday task, one of these being showering.  Have you ever had to constantly fiddle with the water temperature? Ever wish you had music while showering, but don't want to get your device wet? Have you wished you could precisely control your shower with just your voice? Well so did we... And seeing as there isn't a very diverse selection of options, we decided to change that and integrate these ideas into one flexible package.
+
 
 ### What is our purpose, values and mission?
 
-_List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?_
+###### _List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?_
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -21,7 +22,7 @@ _List 2 or 3 key questions that will guide the startup's choices. These should b
 
 ### Co-Marketing and Co-Development
 
-The flexible nature of our product, as well as the employment of industry standards, makes integration with various products from other companies easy. Using our product you can add precision control to many different single and multiple head shower systems for companies including [Kohler](https://www.us.kohler.com/), [Delta](https://www.deltafaucet.com/), and various others. Our onboard audio system easily integrates with companies such as [SiriusXM](https://www.siriusxm.com/), [Pandora](https://www.pandora.com/) and [Bose](https://www.bose.com/) thanks to the inclusion of onboard Wi-Fi and Bluetooth technology. In addition, our system allows for integration with technologies such as [Amazon Alexa](https://www.amazon.com/b?ie=UTF8&node=17934671011) and [Google Assistant](https://assistant.google.com/), allowing voice control of all functions.
+The flexible nature of our product, as well as the employment of industry standard fittings, makes integration with various products from other companies easy. Using our product you can add precision control to many different single and multiple head shower systems for companies including [Kohler](https://www.us.kohler.com/), [Delta](https://www.deltafaucet.com/), and various others. Our onboard audio system easily integrates with companies such as [SiriusXM](https://www.siriusxm.com/), [Pandora](https://www.pandora.com/) and [Bose](https://www.bose.com/) thanks to the inclusion of onboard Wi-Fi and Bluetooth technology. In addition, our system allows for integration with technologies such as [Amazon Alexa](https://www.amazon.com/b?ie=UTF8&node=17934671011) and [Google Assistant](https://assistant.google.com/), allowing voice control of all functions.
 
 Our company strives for innovation and cooperation, and as such is open to branded versions of our hardware from any of the companies listed above, as well as others that meet or exceed our companies standards of quality and ethics.
 
