@@ -2,11 +2,15 @@
  
 # Long-Term Vision Statement
 
-### What are the goals?
+### What are our goals?
 
-### Where did your idea come from?
+Our goal is to develop products that are both user friendly and improve the users experience. Additionally we strive for environmentally friendly designs that include the reduction of water use per unit. We adhere to the United Nation’s Sustainable Development Goals (SDG) in ensuring responsible consumption and production patterns.
 
-### What is the purpose, values and mission?
+### Where did our idea come from?
+
+Our Brains...
+
+### What is our purpose, values and mission?
 
 _List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?_
 
