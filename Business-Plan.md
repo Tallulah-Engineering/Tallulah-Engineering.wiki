@@ -42,9 +42,7 @@ We look forward to bringing our company and our products to the world. We will b
 
 # Strategy for the Next 3 to 5 Years
 
-Strategy for the next 3 to 5 years.
-
-<p>&nbsp;</p>
+###### _Strategy for the next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future._
 
 ### Key milestones/checkpoints 
 
