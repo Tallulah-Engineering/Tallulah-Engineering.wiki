@@ -48,7 +48,7 @@ We look forward to bringing our company and our products to the world. We will b
 
 ### Key milestones/checkpoints 
 
-_Key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer._
+###### _Key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer._
 
 **Prototyping - Due Date**
 * Develop the original code and potential hardware for alpha product.
@@ -76,7 +76,7 @@ _Key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples)
 
 ### Metrics/Measurables
 
-_How to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs_
+###### _How to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs_
 
 * Deadlines hit no later than 2 weeks after expectation.
 * Market value is to be expect no larger than 100$ more than expectation, to keep cheap and affordable as an adaptation product.
@@ -85,7 +85,7 @@ _How to measure success metrics/measurables on your OKRs for your company. Read 
 
 ### Differentiation
 
-_How to differentiate from other companies in the field?_
+###### _How to differentiate from other companies in the field?_
 
 ##### Competitor: [Moen](https://www.moen.com/whats-new/innovation/u)
 
