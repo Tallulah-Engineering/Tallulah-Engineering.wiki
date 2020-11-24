@@ -48,7 +48,7 @@ Some words and stuff about our company...
 <img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/Sterling_Jeppson_Profile_Pic.jpg" width = 100>
 <p>&nbsp;</p>
 <p><i>&nbsp;&nbsp;&nbsp;&nbsp; Sterling Jeppson is a computer science student at California State East Bay. He is currently our lead in the
-Ethics Policy section of our company. </p></i></p>
+Ethics Policy section of our company. With many years of customer service experience Sterling has a strong understanding of the obligations that a company has to its customers as well as the dynamics between employees and managers that make a business successful. Sterling offers this experience to help craft our ethics policy. </p></i></p>
 
 
 <p>&nbsp;</p>
