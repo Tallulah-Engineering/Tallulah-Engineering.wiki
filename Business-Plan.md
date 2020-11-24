@@ -48,8 +48,6 @@ We look forward to bringing our company and our products to the world. We will b
 
 ### Key milestones/checkpoints 
 
-###### _Key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer._
-
 **Develop Alpha Prototype by June 2022**
 * Develop the original code and potential hardware for alpha product.
 * Debug issues between hardware and software.
@@ -77,8 +75,6 @@ We look forward to bringing our company and our products to the world. We will b
 
 
 ### Metrics/Measurables
-
-###### _How to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs_
 
 * Deadlines hit no more than 30 days after designated date.
 * Market value is to be no more than 100$ from expectation.
