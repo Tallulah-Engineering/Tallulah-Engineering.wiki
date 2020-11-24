@@ -47,7 +47,7 @@ We look forward to bringing our company and our products to the world. We will b
 **Develop Alpha Prototype by June 2022**
 * Develop the original code and potential hardware for alpha product.
 * Debug issues between hardware and software.
-* Develop the prototype product.
+* Develop the product prototype.
 
 **Begin Alpha Testing by September 2022**
 * Scout 50+ reliable testers for the alpha product.
@@ -79,7 +79,7 @@ We look forward to bringing our company and our products to the world. We will b
 
 ### Differentiation
 
-Our nearest competitor in automated shower control is currently the company [Moen](https://www.moen.com/whats-new/innovation/u), who offers a shower control with remote control capability. So what differentiates us from our competitors? Elegance, simplicity, flexibility, and control. Elegance and simplicity in our design is achieved via the use of full touch screen control, as opposed to traditional buttons and knobs. This design allows for a flexible product that can not only control the normal functions of a multi-head shower, but also can play your music through the system of your choosing thanks to its built-in Wi-Fi and Bluetooth technology. Similar to our competitors, these functions can be controlled by voice though systems such as Amazon Alexa and Google Assistant allowing you to achieve an enjoyable and unique shower experience.
+Our nearest competitor in automated shower control is currently the company [Moen](https://www.moen.com/whats-new/innovation/u), who offers a shower control with remote control capability. So what differentiates us from our competitors? Elegance, simplicity, flexibility, and control. Elegance and simplicity in our design is achieved via the use of full touch screen control, as opposed to traditional buttons and knobs. This design allows for a flexible product that can not only control the normal functions of a multi-head shower, but also can play your music through the system of your choosing thanks to its built-in Wi-Fi and Bluetooth technology. Similar to our competitors, these functions can be controlled by voice through systems such as Amazon Alexa and Google Assistant allowing you to achieve an enjoyable and unique shower experience.
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
