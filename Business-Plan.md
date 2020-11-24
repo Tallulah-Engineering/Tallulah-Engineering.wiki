@@ -56,16 +56,17 @@ _Key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples)
 * Develop the prototype product.
 
 **Alpha Testing - Running Dates**
-* Scout 50 reliable testers for the alpha product.
+* Scout 50+ reliable testers for the alpha product.
 * 4-6 months of testing and feedback
 * Aim for a score of 70% satisfaction or better 
 * Regularly collect feedback and issues from testers.
 
-**Beta Testing - Running Dates**
+**Beta Development and Testing - Running Dates**
 * Expand team, aim to have at least 10 people each for the software team, hardware team and the marketing team.
 * Develop beta product
+* Employ another 50+ beta testers.
 * Start beta testing.
-* Refine and develop marketable material cost for product hardware.
+* Refine and develop marketable material cost for product hardware, determine acceptable min/max.
 
 **Initial Public Release - Date**
 * Development continues along with beta testing, expect final product build before DATE.
