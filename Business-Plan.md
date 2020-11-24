@@ -80,7 +80,7 @@ We look forward to bringing our company and our products to the world. We will b
 
 ###### _How to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs_
 
-* Deadlines hit no more than 2 weeks after designated date.
+* Deadlines hit no more than 30 days after designated date.
 * Market value is to be no more than 100$ from expectation.
 * Satisfaction margin is within 15% of expected.
 * Outlets should achieve at least 80% of expected demand.
