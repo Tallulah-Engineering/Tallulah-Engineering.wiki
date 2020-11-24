@@ -44,7 +44,7 @@ We look forward to bringing our company and our products to the world. We will b
 
 ###### _Strategy for the next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future._
 
-##### Competitor: [Moen](https://www.moen.com/whats-new/innovation/u)
+##### Competitor: <a href="https://www.moen.com/whats-new/innovation/u" target="_blank">Moen</a>
 
 ### Key milestones/checkpoints 
 
