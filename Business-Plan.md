@@ -51,26 +51,26 @@ We look forward to bringing our company and our products to the world. We will b
 _Key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer._
 
 **Building the first machine - Due Date**
-* Develop the original code and potential hardware for alpha product
-* Porting code to have it work on the designated alpha hardware
-* Debug (not refining) issue between hardware and software capability
-* Develop the prototype product
+* Develop the original code and potential hardware for alpha product.
+* Porting code to have it work on the designated alpha hardware.
+* Debug (not refining) issue between hardware and software capability.
+* Develop the prototype product.
 
 **Alpha Testing - Running Dates**
 * Scout 50 legitimate testers for the alpha product.
-* Given 4-6 months of test and feedback period, aim to score a 70% satisfaction rate and regularly collect feedback and issues from testers
+* Given 4-6 months of test and feedback period, aim to score a 70% satisfaction rate and regularly collect feedback and issues from testers.
 
 **Beta Testing**
 * Expand team, aim to have at least 10 people each for the software team, hardware team and the marketing team.
-* Team start working on beta product along with the start of alpha test
-* Refine and develop marketable material cost for product hardware
-* Merger of software and hardware with refinement and debug
+* Team start working on beta product along with the start of alpha test.
+* Refine and develop marketable material cost for product hardware.
+* Merger of software and hardware with refinement and debug.
 
 **Initial Public Release - Date**
-* Provide phase 2 testing
-* Develop continues along with phase 2 testing, expect final product build before DATE
-* Aimed release date
-* Market and advertise product starting, aim to have 500 pre-order by release day
+* Provide phase 2 testing.
+* Develop continues along with phase 2 testing, expect final product build before DATE.
+* Aimed release date.
+* Market and advertise product starting, aim to have 500 pre-order by release day.
 
 
 ### Metrics/Measurables
@@ -79,8 +79,8 @@ _How to measure success metrics/measurables on your OKRs for your company. Read 
 
 * Deadlines hit no later than 2 weeks after expectation.
 * Market value is to be expect no larger than 100$ more than expectation, to keep cheap and affordable as an adaptation product.
-* Satisfaction margin is within 15% of expected
-* Outlets should achieve at least 80% of numerical expect
+* Satisfaction margin is within 15% of expected.
+* Outlets should achieve at least 80% of expected demand.
 
 ### Differentiation
 
