@@ -40,7 +40,7 @@ We look forward to bringing our company and our products to the world. We will b
 
 
 
-# Strategy for the Next 3 to 5 Years
+# Strategy for the Next 3 to 5 Years - IN PROGRESS
 
 ###### _Strategy for the next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future._
 
@@ -57,11 +57,11 @@ _Key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples)
 * Develop the prototype product
 
 **Alpha Testing - Running Dates**
-* Scout 50 legitimate tester that won’t leak company information for the alpha product by the start of the 4th quarter of 2020
-* Given 2 month of test and feedback period, aim to score a 70% satisfaction rate and regularly collect feedback and issues from testers
+* Scout 50 legitimate testers for the alpha product.
+* Given 4-6 months of test and feedback period, aim to score a 70% satisfaction rate and regularly collect feedback and issues from testers
 
 **Beta Testing**
-* Team expands and opens for hire, aim to have at least 20 people each for the software team, hardware team and the marketing team.
+* Expand team, aim to have at least 10 people each for the software team, hardware team and the marketing team.
 * Team start working on beta product along with the start of alpha test
 * Refine and develop marketable material cost for product hardware
 * Merger of software and hardware with refinement and debug
