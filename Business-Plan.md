@@ -50,27 +50,27 @@ We look forward to bringing our company and our products to the world. We will b
 
 _Key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer._
 
-**Building the first machine - Due Date**
+**Prototyping - Due Date**
 * Develop the original code and potential hardware for alpha product.
-* Porting code to have it work on the designated alpha hardware.
-* Debug (not refining) issue between hardware and software capability.
+* Debug issues between hardware and software.
 * Develop the prototype product.
 
 **Alpha Testing - Running Dates**
-* Scout 50 legitimate testers for the alpha product.
-* Given 4-6 months of test and feedback period, aim to score a 70% satisfaction rate and regularly collect feedback and issues from testers.
+* Scout 50 reliable testers for the alpha product.
+* 4-6 months of testing and feedback
+* Aim for a score of 70% satisfaction or better 
+* Regularly collect feedback and issues from testers.
 
-**Beta Testing**
+**Beta Testing - Running Dates**
 * Expand team, aim to have at least 10 people each for the software team, hardware team and the marketing team.
-* Team start working on beta product along with the start of alpha test.
+* Develop beta product
+* Start beta testing.
 * Refine and develop marketable material cost for product hardware.
-* Merger of software and hardware with refinement and debug.
 
 **Initial Public Release - Date**
-* Provide phase 2 testing.
-* Develop continues along with phase 2 testing, expect final product build before DATE.
+* Development continues along with beta testing, expect final product build before DATE.
 * Aimed release date.
-* Market and advertise product starting, aim to have 500 pre-order by release day.
+* Marketing of product starting, aim to have 500 pre-order by release day.
 
 
 ### Metrics/Measurables
