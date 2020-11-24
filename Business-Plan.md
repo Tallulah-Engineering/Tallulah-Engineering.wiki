@@ -50,25 +50,25 @@ We look forward to bringing our company and our products to the world. We will b
 
 ###### _Key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer._
 
-**Develop Prototype by DATE**
+**Develop Prototype by _DATE_**
 * Develop the original code and potential hardware for alpha product.
 * Debug issues between hardware and software.
 * Develop the prototype product.
 
-**Begin Alpha Testing by DATE**
+**Begin Alpha Testing by _DATE_**
 * Scout 50+ reliable testers for the alpha product.
 * 4-6 months of testing and feedback
 * Aim for a score of 70% satisfaction or better 
 * Regularly collect feedback and issues from testers.
 
-**Begin Beta Development and Testing by DATE**
+**Begin Beta Development and Testing by _DATE_**
 * Expand team, aim to have at least 10 people each for the software team, hardware team and the marketing team.
 * Develop beta product
 * Employ another 50+ beta testers.
 * Start beta testing.
 * Refine and develop marketable material cost for product hardware, determine acceptable min/max.
 
-**Initial Public Release by DATE**
+**Initial Public Release by _DATE_**
 * Development continues along with beta testing, expect final product build before DATE.
 * Aimed release date.
 * Marketing of product starting, aim to have 500 pre-order by release day.
@@ -78,8 +78,8 @@ We look forward to bringing our company and our products to the world. We will b
 
 ###### _How to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs_
 
-* Deadlines hit no later than 2 weeks after expectation.
-* Market value is to be expect no larger than 100$ more than expectation, to keep cheap and affordable as an adaptation product.
+* Deadlines hit no later than 2 weeks after designated date.
+* Market value is to be no more than 100$ from expectation.
 * Satisfaction margin is within 15% of expected.
 * Outlets should achieve at least 80% of expected demand.
 
