@@ -50,13 +50,45 @@ We look forward to bringing our company and our products to the world. We will b
 
 _Key milestones/checkpoints described by OKRs (read here about OKRS w/ Examples) as it relates to the tech product/service your company will offer._
 
+**Building the first machine - Due Date**
+* Develop the original code and potential hardware for alpha product
+* Porting code to have it work on the designated alpha hardware
+* Debug (not refining) issue between hardware and software capability
+* Develop the prototype product
+
+**Alpha Testing - Running Dates**
+* Scout 50 legitimate tester that won’t leak company information for the alpha product by the start of the 4th quarter of 2020
+* Given 2 month of test and feedback period, aim to score a 70% satisfaction rate and regularly collect feedback and issues from testers
+
+**Beta Testing**
+* Team expands and opens for hire, aim to have at least 20 people each for the software team, hardware team and the marketing team.
+* Team start working on beta product along with the start of alpha test
+* Refine and develop marketable material cost for product hardware
+* Merger of software and hardware with refinement and debug
+
+**Initial Public Release - Date**
+* Provide phase 2 testing
+* Develop continues along with phase 2 testing, expect final product build before DATE
+* Aimed release date
+* Market and advertise product starting, aim to have 500 pre-order by release day
+
+
 ### Metrics/Measurables
 
 _How to measure success metrics/measurables on your OKRs for your company. Read here about OKRs and Examples -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs_
 
+* Deadlines hit no later than 2 weeks after expectation.
+* Market value is to be expect no larger than 100$ more than expectation, to keep cheap and affordable as an adaptation product.
+* Satisfaction margin is within 15% of expected
+* Outlets should achieve at least 80% of numerical expect
+
 ### Differentiation
 
 _How to differentiate from other companies in the field?_
+
+* Design
+* Features
+* Control
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
