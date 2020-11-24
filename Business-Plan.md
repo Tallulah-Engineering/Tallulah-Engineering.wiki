@@ -65,7 +65,7 @@ We look forward to bringing our company and our products to the world. We will b
 * Expand team, aim to have at least 10 people each for the software team, hardware team and the marketing team.
 * Develop beta product
 * Employ another 50+ beta testers.
-* Start beta testing.
+* Start beta testing - 4-6 Months.
 * Refine and develop marketable material cost for product hardware, determine acceptable min/max.
 
 **Initial Public Release by _DATE_**
