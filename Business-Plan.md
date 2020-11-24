@@ -42,11 +42,7 @@ We look forward to bringing our company and our products to the world. We will b
 
 # Strategy for the Next 3 to 5 Years
 
-#  --- IN PROGRESS ---
-
-###### _Strategy for the next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you learned from it in terms of maximizing the startups potential for the future._
-
-### Key milestones/checkpoints 
+### Key Milestones and Checkpoints 
 
 **Develop Alpha Prototype by June 2022**
 * Develop the original code and potential hardware for alpha product.
@@ -74,7 +70,7 @@ We look forward to bringing our company and our products to the world. We will b
 * Target release date - Early November 2025.
 
 
-### Metrics/Measurables
+### Metrics and Measurables
 
 * Deadlines hit no more than 30 days after designated date.
 * Market value is to be no more than 100$ from expectation.
