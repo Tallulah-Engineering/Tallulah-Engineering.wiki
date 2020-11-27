@@ -8,7 +8,7 @@
 
 # Our Product
 
-Some words and stuff about our company...
+Some words and stuff about our product...
 
 <p>&nbsp;</p>
 
