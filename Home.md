@@ -6,7 +6,7 @@
 
 <p>&nbsp;</p>
 
-# About Us
+# Our Product
 
 Some words and stuff about our company...
 
