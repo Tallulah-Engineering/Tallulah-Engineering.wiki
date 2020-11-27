@@ -4,7 +4,7 @@
 
 **Our Company**
 
-* [About Us](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki#about-us)
+* [Our Product](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki#our-product)
 * [Our Team](https://github.com/Tallulah-Engineering/Tallulah-Engineering/wiki#our-team)
 
 **Business Plan**
