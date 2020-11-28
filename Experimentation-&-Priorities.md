@@ -12,8 +12,8 @@
   overall satisfaction with the product, as well as the price.
 
 * In our final development phase, we will have created a functional prototype with materials within our price range. We will begin marketing our product 
-  through ads and we will distribute our product to several different news sources for review. In addition, we will look for influencers to advertise our  
-  product on YouTube and Instagram. We will use these marketing campaigns to measure overall customer engagement, make changes as necessary, and hit our  
+  through ads and we will distribute our product to several different news sources for review. In addition, we will look for influencers to advertise our 
+  product on YouTube and Instagram. We will use these marketing campaigns to measure overall customer engagement, make changes as necessary, and hit our 
   goal of 500 pre-orders.
 
 # Priorities
