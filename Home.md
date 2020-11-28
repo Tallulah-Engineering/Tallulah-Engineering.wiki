@@ -37,7 +37,7 @@ Some words and stuff about our product...
 
 
 ### Jordan Cusick
-<img src = "https://easternfunding.com/wp-content/uploads/2018/11/sad-face-2.jpg" width = 100>
+<img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/Jordan_Cusick_Profile_Pic.jpeg" width = 100>
 <p>&nbsp;</p>
 <p><i>&nbsp;&nbsp;&nbsp;&nbsp; Jordan Cusick is a computer science student at CSU East Bay working towards a Bachelors Degree. Currently the lead of the Experimentation and Priorities section of our company, Jordan capitalizes on his strong analytical skills and creative insight to ensure our company's development goals are aligned with the needs of our customer base to maximize growth.
 
