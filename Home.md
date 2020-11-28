@@ -8,7 +8,7 @@
 
 # Our Product
 
-Some words and stuff about our product...
+Our company is developing an adaptable multi-head shower controller
 
 <p>&nbsp;</p>
 
