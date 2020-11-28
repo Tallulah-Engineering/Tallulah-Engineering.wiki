@@ -18,6 +18,8 @@
 
 # Priorities
 
+###### Give which experiment/hypothesis you will test first --as it is a high priority
+
 People
 
 <p>&nbsp;</p>
