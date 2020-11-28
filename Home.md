@@ -8,11 +8,13 @@
 
 # Our Product
 
-Our company is developing an adaptable multi-head shower controller
+###### From the beginning of life on Earth, one important element of survival has been water, it has literally shaped the world we live in, and it is a precious commodity. 
 
 <p>&nbsp;</p>
 
-<img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/TE%20Controller.JPG" width=800>
+<img src = "https://github.com/Tallulah-Engineering/Tallulah-Engineering/blob/master/TE%20Controller.JPG" width=600>
+
+#### Our company is developing an adaptable multi-head shower controller that will incorporate many water saving features as we strive to help reduce the volume of water consumed by our customers. And as an added bonus it is also equipped with WiFi, Bluetooth, Pandora music capability and voice/phone control (Thru Amazon Alexa, Apple Home or Google Assistant), allowing you to have a truly enjoyable experience.
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
