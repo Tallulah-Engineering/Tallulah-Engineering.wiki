@@ -16,9 +16,13 @@
   product on YouTube and Instagram. We will use these marketing campaigns to measure overall customer engagement, make changes as necessary, and hit our 
   goal of 500 pre-orders.
 
+<p>&nbsp;</p>
+
 # Priorities
 
 Our top priorities will be to create the 2D interactive demo and receive feedback from our beta testers. This experiment is important because it allows potential customers to interact with the features instead of just reading about them. It will give us valuable information about how potential customers are feeling about our product, a price range, and features that we may have overlooked. The price range is essential because it will allow us to start determining what materials to use when we transform our virtual prototype into a physical one.
 
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 
 ***
